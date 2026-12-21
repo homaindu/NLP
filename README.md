@@ -1,3 +1,7 @@
+About Dataset:
+
+The Spam-Ham email dataset is processed using NLP techniques such as tokenization, stopword removal, and lemmatization, and converted into numerical embeddings to train machine learning models for spam detection.
+
 
 ### 1. Natural Language Processing (NLP)
 
